@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+.env
+.env.local
+.env.*
+*.log
+.DS_Store
+.cache
+.turbo
+coverage/
+.vercel
